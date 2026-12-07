@@ -1,8 +1,72 @@
+# Environment and secrets
 .env
 .env.*
+!.env.example
+
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+egg-info/
+.eggs/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
 .venv/
 venv/
+env/
+ENV/
+
+# Node.js
 node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+.yarn/
+.pnpm-store/
+**/dist/
+**/build/
+.next/
+out/
+.nuxt/
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+*.code-workspace
+
+# Test, coverage, and local tooling
+coverage/
+.nyc_output/
+.pyre/
+.pytype/
+
+# Smart contract tooling and generated artifacts
+artifacts/
+cache/
+typechain-types/
+.ganache/
+
+# OS and editor files
 .DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
