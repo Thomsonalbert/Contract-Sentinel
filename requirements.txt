@@ -1,0 +1,11 @@
+# Contract Sentinel dependencies
+# Install with: pip install -r requirements.txt
+
+# Claude API client (structured outputs need a recent version)
+anthropic>=2.10.0
+
+# Slither static analyzer (also installs solc-select for the Solidity compiler)
+slither-analyzer>=0.11.0
+
+# Test runner
+pytest>=8.0
